@@ -1,0 +1,15 @@
+[project]
+name = "acp-agent-communication-protocol"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "acp-sdk>=1.0.3",
+    "crewai>=0.165.1",
+    "crewai-tools>=0.62.3",
+    "ddgs>=9.5.4",
+    "mcp>=1.13.1",
+    "nest-asyncio>=1.6.0",
+    "smolagents[mcp]>=1.21.2",
+]
